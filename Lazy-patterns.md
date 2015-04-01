@@ -1,5 +1,3 @@
-#summary Documentation for lazy patterns
-
 # Lazy patterns
 
 This page documents lazy patterns in releases 0.3 and 0.4.
